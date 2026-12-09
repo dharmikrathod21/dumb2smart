@@ -1,0 +1,20 @@
+{
+  "name": "dumb2smart",
+  "version": "1.0.0",
+  "description": "Website Engineering Intelligence for Small LLMs",
+  "type": "module",
+  "scripts": {
+    "start": "node web-server.js",
+    "dev": "node web-server.js",
+    "mcp": "node simple-server.js"
+  },
+  "dependencies": {
+    "express": "^4.18.2"
+  },
+  "engines": {
+    "node": ">=18.0.0"
+  },
+  "keywords": ["mcp", "website", "generator", "react", "tailwind", "design-system", "components", "ai", "llm"],
+  "author": "",
+  "license": "MIT"
+}
